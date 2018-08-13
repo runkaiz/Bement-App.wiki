@@ -1,3 +1,3 @@
-Welcome to the Bement wiki!
+Welcome to the Bement Parent Portal wiki!
 
-Sorry there is nothing here since the app does not exist just yet.
+Warning: Few might confuse "The Bement School" with "Bement Parent Portal". This Wiki is about the latter.
